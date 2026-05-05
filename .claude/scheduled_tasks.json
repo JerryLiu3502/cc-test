@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "ca5cbd3a",
+      "cron": "0 9 * * *",
+      "prompt": "bash /Users/jerry/Audio/今日AI大事/run_daily.sh 2>&1",
+      "createdAt": 1777862690012,
+      "recurring": true,
+      "createdBySessionId": "9b063ef4-a3ae-4b9f-9650-4582a6ba7526",
+      "createdByPid": 41738,
+      "createdByProcStart": "Sat May  2 14:29:04 2026"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "合并 Word 为 PDF"
+  short_description: "将文件夹内 Word 文档合成一个 PDF"
+  default_prompt: "使用 $merge-docx-to-pdf 将这个文件夹里的所有 Word 文档合并成一个 PDF。"
